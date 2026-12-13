@@ -10,7 +10,6 @@ import {
   contact,
   faqs,
   services,
-  steps,
 } from "@/data/site";
 import { cn } from "@/lib/utils";
 
@@ -177,7 +176,6 @@ function Philosophy() {
 
 function Expect() {
   const [mode, setMode] = useState<"adult" | "baby">("adult");
-  const [openStep, setOpenStep] = useState<number | null>(null);
 
   return (
     <section id="expect" className="section-pad bg-cream">
@@ -216,45 +214,9 @@ function Expect() {
 
         {mode === "adult" ? (
           <>
-            <ol className="mt-8 grid gap-3 sm:mt-10 sm:grid-cols-2 sm:gap-5">
-              {steps.map((s, i) => {
-                const isOpen = openStep === i;
-                return (
-                  <li key={s.title} className="card-soft p-4 sm:p-7">
-                    <button
-                      type="button"
-                      onClick={() => setOpenStep(isOpen ? null : i)}
-                      aria-expanded={isOpen}
-                      aria-controls={`step-body-${i}`}
-                      className="flex w-full items-center justify-between gap-3 text-left sm:pointer-events-none"
-                    >
-                      <div className="min-w-0">
-                        <span className="accent-text text-sm sm:text-lg">
-                          {i + 1}
-                        </span>
-                        <h3 className="mt-0.5 text-base sm:mt-1 sm:text-xl">{s.title}</h3>
-                      </div>
-                      <ChevronDown
-                        aria-hidden
-                        className={cn(
-                          "size-5 shrink-0 text-celadon transition-transform sm:hidden",
-                          isOpen && "rotate-180",
-                        )}
-                      />
-                    </button>
-                    <p
-                      id={`step-body-${i}`}
-                      className={cn(
-                        "text-foreground/80 sm:!mt-2 sm:!block",
-                        isOpen ? "mt-3 block" : "hidden",
-                      )}
-                    >
-                      {s.body}
-                    </p>
-                  </li>
-                );
-              })}
-            </ol>
+            <p className="mt-8 text-foreground/80">
+              Your session will consist of a wellness consultation followed by a bespoke wellness experience combining personalised bodywork with your choice of facial sculpting or buccal massage, designed to release tension, restore balance and leave you feeling renewed.
+            </p>
             <p className="mt-6 text-base text-foreground/85">
               <span className="font-medium text-foreground">Disclaimer · </span>
               {aftercareDisclaimer}
@@ -287,14 +249,6 @@ function Services() {
       <div className="mx-auto max-w-[900px] px-5">
         <div>
           <h2 className="text-3xl md:text-4xl">Services</h2>
-          <p className="mt-4 text-foreground/75">
-            Your first visit includes a wellness consultation followed by a bespoke whole body
-            session.
-          </p>
-          <p className="mt-3 text-foreground/75">
-            Follow-up sessions allow us to focus on specific areas of the body therefore less
-            time is sufficient.
-          </p>
         </div>
 
         <div className="mt-6 rounded-xl border border-peach/50 bg-background p-4 sm:p-5">

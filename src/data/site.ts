@@ -50,11 +50,7 @@ export const services = [
   },
   {
     name: "Buccal massage focus session",
-    options: [{ duration: "30 min", price: "50 €", href: `${ACUITY}/97795459/calendar/14510928` }],
-  },
-  {
-    name: "Head, neck and shoulder focus session",
-    options: [{ duration: "30 min", price: "50 €", href: `${ACUITY}/97795887/calendar/14510928` }],
+    options: [{ duration: "45 min", price: "75 €", href: `${ACUITY}/101469557/calendar/14510928` }],
   },
   {
     name: "Baby Massage",
@@ -222,7 +218,6 @@ export const servicesDE = services.map((s, i) => ({
     "Folgebehandlung",
     "Kobido-Massage (Gesichtsmodellierung)",
     "Bukkalmassage Fokus-Sitzung",
-    "Kopf, Nacken und Schultern Fokus-Sitzung",
     "Babymassage",
   ][i]!,
 }));
