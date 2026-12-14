@@ -27,7 +27,7 @@ export function Footer() {
               {isEnglish ? "Opening Times" : "Öffnungszeiten"}
             </h3>
             <p className="mt-4 text-foreground/85">
-              {isEnglish ? "Thursday & Saturday" : "Donnerstag & Samstag"}
+              {isEnglish ? "Thursday" : "Donnerstag"}
             </p>
             <p className="mt-1 text-foreground/85">
               {isEnglish ? "by appointment" : "nach Vereinbarung"}
