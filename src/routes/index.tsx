@@ -229,7 +229,7 @@ function Expect() {
         {mode === "adult" ? (
           <>
             <p className="mt-8 text-foreground/80">
-              Deine Session beginnt mit einer Wellness-Beratung, gefolgt von einem individuell auf dich abgestimmten Wellness-Erlebnis. Dieses vereint eine personalisierte Körperbehandlung mit deiner Wahl aus Facial Sculpting oder Buccal Massage – damit Du Verspannungen lösen, wieder in Balance kommen und Dich rundum erholt und wie neu fühlen kannst.
+              Deine Session beginnt mit einer Wellness-Beratung, gefolgt von einem individuell auf dich abgestimmten Wellness-Erlebnis. Dieses vereint eine personalisierte Bodywork-Behandlung mit deiner Wahl aus Facial Sculpting oder Buccal Massage – damit Du dich vollkommen entspannen, wieder in Balance kommen und Dich rundum erholt und wie neu fühlen kannst.
             </p>
             <p className="mt-6 text-base text-foreground/85">
               <span className="font-medium text-foreground">Haftungsausschluss · </span>
