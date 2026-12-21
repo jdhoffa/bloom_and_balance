@@ -215,7 +215,7 @@ function Expect() {
         {mode === "adult" ? (
           <>
             <p className="mt-8 text-foreground/80">
-              Your session will consist of a wellness consultation followed by a bespoke wellness experience combining personalised bodywork with your choice of facial sculpting or buccal massage, designed to release tension, restore balance and leave you feeling renewed.
+              Your session will consist of a wellness consultation followed by a bespoke wellness experience combining personalised bodywork with your choice of facial sculpting or buccal massage, designed to help you fully unwind, restore balance and leave you feeling renewed.
             </p>
             <p className="mt-6 text-base text-foreground/85">
               <span className="font-medium text-foreground">Disclaimer · </span>
