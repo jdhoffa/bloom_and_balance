@@ -39,6 +39,10 @@ export const services = [
     ],
   },
   {
+    name: "Buccal massage focus session",
+    options: [{ duration: "45 min", price: "75 €", href: `${ACUITY}/101469557/calendar/14510928` }],
+  },
+  {
     name: "Kobido massage (Facial Sculpting)",
     options: [
       {
@@ -47,10 +51,6 @@ export const services = [
         href: "https://app.acuityscheduling.com/schedule.php?owner=40285797&appointmentType=99131492",
       },
     ],
-  },
-  {
-    name: "Buccal massage focus session",
-    options: [{ duration: "45 min", price: "75 €", href: `${ACUITY}/101469557/calendar/14510928` }],
   },
   {
     name: "Baby massage",
@@ -216,8 +216,8 @@ export const servicesDE = services.map((s, i) => ({
   name: [
     "Erstberatung & bespoke Bodywork Session",
     "Folgesession",
-    "Kobido-Massage (Facial Sculpting)",
     "Bukkalmassage Fokus-Session",
+    "Kobido-Massage (Facial Sculpting)",
     "Babymassage",
   ][i]!,
 }));
